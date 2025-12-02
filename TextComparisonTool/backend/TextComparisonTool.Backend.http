@@ -1,0 +1,6 @@
+@TextComparisonTool.Backend_HostAddress = http://localhost:5244
+
+GET {{TextComparisonTool.Backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
